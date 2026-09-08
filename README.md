@@ -8,5 +8,7 @@ The leading timestamp of each line is parsed; records without one are skipped.
 
 `--follow` polls for appended lines, `--from-start` replays existing content,
 `--interval` sets the poll delay and `--ts-layout` adds a custom time format.
+Files are re-read from the current offset, so rotated paths keep the old
+handle until the process restarts.
 
     go test ./...
